@@ -33,3 +33,4 @@ public class conectaDAO {
 }
 //funcionalidade: vender produto 
 // funcionalidade: tela de vendas
+// funcionalidade: listar produtos vendidos
